@@ -1,0 +1,106 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BASE ===== */
+body {
+    font-family: Arial, sans-serif;
+    background: #e5e5e5;
+    color: #111;
+}
+
+/* ===== CV CONTAINER ===== */
+.cv {
+    max-width: 1100px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 40px;
+}
+
+/* ===== HEADER ===== */
+.cv-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #111;
+    padding-bottom: 30px;
+}
+
+.header-left h1 {
+    font-size: 48px;
+}
+
+.header-right {
+    text-align: right;
+}
+
+.header-right img {
+    width: 160px;
+    margin-bottom: 10px;
+}
+
+/* ===== BODY ===== */
+.cv-body {
+    display: flex;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    width: 30%;
+}
+
+.sidebar h2 {
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    margin-bottom: 10px;
+    color: #475569;
+}
+
+/* ===== CONTENT ===== */
+.content {
+    width: 70%;
+}
+
+.content h2 {
+    margin: 25px 0 10px;
+}
+
+article {
+    margin-bottom: 20px;
+}
+
+article span {
+    font-size: 14px;
+    color: #555;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .cv-header,
+    .cv-body {
+        flex-direction: column;
+    }
+
+    .header-right {
+        text-align: left;
+        margin-top: 20px;
+    }
+
+    .sidebar,
+    .content {
+        width: 100%;
+    }
+}
